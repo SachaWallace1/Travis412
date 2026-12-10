@@ -18,4 +18,15 @@ public class SimpleCalculatorTest {
 		assertEquals(calc.subtract(5,3), 2);
 	}
 
+	@Test
+	public void testDivide(){
+		SimpleCalculator calc = new SimpleCalculator();
+		assertEquals(calc.divide(20,5), 4);
+	}
+
+	@Test
+	public void testMultiply(){
+		SimpleCalculator calc = new SimpleCalculator();
+		assertEquals(calc.multiply(3,5), 15);
+	}
 }
